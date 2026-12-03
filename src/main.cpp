@@ -156,6 +156,8 @@ void setup_wifi() {
   logger.infof("Initiating WiFi connection to SSID '%s'%s", ssid,
                (pass_len == 0) ? " (open network)" : "");
   WiFi.mode(WIFI_STA);
+  WiFi.setScanMethod(WIFI_ALL_CHANNEL_SCAN);
+  WiFi.setSortMethod(WIFI_CONNECT_AP_BY_SIGNAL);
   WiFi.setAutoReconnect(true);
   WiFi.setSleep(false);
   WiFi.onEvent([](WiFiEvent_t event, WiFiEventInfo_t info) {
