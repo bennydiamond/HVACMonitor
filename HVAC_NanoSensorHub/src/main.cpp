@@ -24,7 +24,7 @@
 // ======================================================================
 
 // --- Firmware & Protocol ---
-const char NANO_FIRMWARE_VERSION[] PROGMEM = "1.5.0";
+const char NANO_FIRMWARE_VERSION[] PROGMEM = "1.5.1";
 #define CMD_GET_SENSORS 'S' // Request sensor data
 #define RSP_SENSORS 's'     // Response with sensor data
 #define CMD_GET_VERSION 'V'
@@ -124,11 +124,11 @@ const char FMT_I2C_WRITE[] PROGMEM = "%c%02X";
 // --- Pin Definitions ---
 #define PRESSURE_SENSOR_PIN A0
 #define GEIGER_PIN 2
-#define FAN_CT_CLAMP_PIN A2
+#define FAN_CT_CLAMP_PIN A1
 #define DEBUG_LED_PIN 13
 #define LIQUID_LEVEL_SENSOR_PIN 8
 #define COMPRESSOR_CT_CLAMP_PIN A3
-#define GEOTHERMAL_PUMP_CT_CLAMP_PIN A1
+#define GEOTHERMAL_PUMP_CT_CLAMP_PIN A2
 #define CO_SENSOR_PIN A6 // MCP616 output connected to A6
 
 // --- Timing Constants ---
